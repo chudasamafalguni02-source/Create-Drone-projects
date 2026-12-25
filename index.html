@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drones: Changing and Making the Future</title>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Nunito,Arial,sans-serif;line-height:1.65;color:#17303f;background:#eef7fc url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22140%22%20height%3D%22140%22%20fill%3D%22none%22%20stroke%3D%22%231f4e6b%22%20stroke-width%3D%221.2%22%20opacity%3D%220.13%22%3E%0A%3Cg%20transform%3D%22translate%288%208%29%22%3E%3Cpath%20d%3D%22M8%208l20%2020M28%208L8%2028%22/%3E%3Crect%20x%3D%2213%22%20y%3D%2213%22%20width%3D%2210%22%20height%3D%2210%22%20rx%3D%222%22/%3E%3Ccircle%20cx%3D%227%22%20cy%3D%227%22%20r%3D%226%22/%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%227%22%20r%3D%226%22/%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2229%22%20r%3D%226%22/%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%2229%22%20r%3D%226%22/%3E%3C/g%3E%0A%3Cg%20transform%3D%22translate%2884%2018%29%22%3E%3Cellipse%20cx%3D%229%22%20cy%3D%226%22%20rx%3D%229%22%20ry%3D%223%22/%3E%3Cellipse%20cx%3D%2227%22%20cy%3D%226%22%20rx%3D%229%22%20ry%3D%223%22/%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%226%22%20r%3D%222%22/%3E%3C/g%3E%0A%3Cg%20transform%3D%22translate%2820%2086%29%22%3E%3Crect%20width%3D%2234%22%20height%3D%2218%22%20rx%3D%223%22/%3E%3Cpath%20d%3D%22M34%205h4v8h-4M7%209h8M11%205v8M22%209h7%22/%3E%3C/g%3E%0A%3Cg%20transform%3D%22translate%2892%2082%29%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%2220%22%20height%3D%2220%22/%3E%3Cpath%20d%3D%22M10%200v5M20%200v5M10%2025v5M20%2025v5M0%2010h5M0%2020h5M25%2010h5M25%2020h5%22/%3E%3C/g%3E%0A%3Cg%20transform%3D%22translate%2870%20118%29%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%227%22/%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%222%22/%3E%3C/g%3E%3C/svg%3E");min-height:100vh}
+h1,h2,h3,nav a,.btn{font-family:'Exo 2',Arial,sans-serif;line-height:1.25}
+nav{position:sticky;top:0;z-index:2;display:flex;justify-content:center;gap:8px;padding:10px;background:#17303f}
+nav a{color:#fff;text-decoration:none;padding:6px 14px;border-radius:20px;font-size:.9rem}
+nav a.on{background:#ffb627;color:#17303f}
+main{max-width:760px;margin:auto;padding:28px 18px 60px}
+.page{display:none} .page.show{display:block}
+header{text-align:center;padding:20px 0}
+h1{font-size:clamp(2.2rem,10vw,4rem);color:#0b6e99}
+header p{font-weight:700}
+header svg{width:220px;max-width:70%;color:#0b6e99;margin-top:14px}
+header svg{animation:fly 4s ease-in-out infinite}
+@keyframes fly{50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){header svg{animation:none}}
+h2{font-size:1.6rem;margin:18px 0;text-align:center}
+.card,li,.script{background:rgba(255,255,255,.92);border-radius:14px;box-shadow:0 3px 12px rgba(23,48,63,.1)}
+.card{display:flex;gap:14px;padding:18px;margin-bottom:14px;border-left:6px solid #ffb627}
+.card span{font-size:1.8rem}
+h3{color:#0b6e99;font-size:1.1rem}
+ol{padding-left:28px} li{padding:14px 16px;margin-bottom:10px} li::marker{font-weight:700;color:#0b6e99}
+.script{padding:22px} .script p{margin-bottom:14px}
+.mail{color:#0b6e99;text-decoration:underline;font-weight:700;overflow-wrap:anywhere}
+.poster{margin-top:24px;background:#0b6e99;color:#fff;text-align:center;padding:32px 20px;border-radius:18px;border:6px solid #ffb627}
+.poster svg{width:180px;max-width:70%}
+.poster h2{margin:10px 0}
+.btn{display:inline-block;margin-top:18px;padding:13px 26px;background:#ffb627;color:#17303f;border-radius:30px;text-decoration:none;font-weight:800}
+.next{text-align:center}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:24px}
+.pager .btn{margin:0}
+.btn.off{opacity:.4}
+</style>
+</head>
+<body>
+<nav aria-label="Pages"><a href="#home">Drones</a><a href="#working">How it works</a><a href="#project">My project</a></nav>
+<main>
+<section class="page show" id="home">
+<header><h1>Drones</h1><p>Changing and Making the Future</p><svg viewBox="0 0 200 120" role="img" aria-label="Drone"><g stroke="currentColor" stroke-width="6" stroke-linecap="round" fill="none"><path d="M40 45L100 70L160 45"/><path d="M80 82l-12 22M120 82l12 22"/><path d="M40 45V32M160 45V32"/></g><g fill="currentColor"><rect x="72" y="56" width="56" height="30" rx="14"/><ellipse class="p" cx="40" cy="30" rx="34" ry="5"/><ellipse class="p" cx="160" cy="30" rx="34" ry="5"/></g><circle cx="100" cy="74" r="7" fill="#ffb627"/></svg></header>
+<h2>How Are Drones Making History</h2>
+<article class="card"><span aria-hidden="true">🌱</span><div><h3>Agricultural usage</h3><p>Drones continuously check the plants and sprinkle water if needed. This helps farmers a lot and reduces their effort.</p></div></article><article class="card"><span aria-hidden="true">📦</span><div><h3>Delivering products and reducing labour work</h3><p>Drones are delivering products ordered online by people. For example, Amazon has a drone delivery system known as “Prime Air”.</p></div></article><article class="card"><span aria-hidden="true">🚒</span><div><h3>Helping in rescue and emergencies</h3><p>They help in cases of fire in buildings by throwing water. They also help military forces during operations.</p></div></article><article class="card"><span aria-hidden="true">✨</span><div><h3>And much more</h3><p>Drones help in many other things besides these.</p></div></article>
+
+<div class="pager"><span class="btn off" aria-disabled="true">Previous</span><a class="btn" href="#working">Next</a></div>
+</section>
+<section class="page" id="working">
+<h2>How a Drone Works</h2>
+<h3 style="margin-bottom:12px;text-align:center">Materials required and their functions</h3>
+<ol><li><h3>LiPo battery</h3><p>Powers everything, including the motors, ESCs, etc. It can be 11.1V, 14.8V or 22.2V, with 2200mAh, 6800mAh, 8000mAh, etc.</p></li><li><h3>High powered BLDC motors</h3><p>BLDC motors of 2200KV or 1800KV that reach 20,000+ RPM.</p></li><li><h3>Propellers</h3><p>Attached to the motors. Neighbouring propellers spin in opposite directions, creating lift while keeping the drone from spinning.</p></li><li><h3>Transmitter</h3><p>Sends commands to the receiver (where to give power, how much, etc.).</p></li><li><h3>Receiver</h3><p>Receives the commands sent by the transmitter.</p></li><li><h3>Flight controller</h3><p>The main brain of the drone that controls everything.</p></li><li><h3>ESCs (Electronic Speed Controllers)</h3><p>Make the BLDC motors work and control their speed.</p></li><li><h3>PDB (Power Distribution Board)</h3><p>Distributes power to the ESCs, motors, etc.</p></li><li><h3>Gyro</h3><p>Senses tilting and helps keep the drone stable in the air.</p></li><li><h3>Battery charger</h3><p>Charges the battery.</p></li><li><h3>Drone frame</h3><p>The main body of the drone that holds all the components.</p></li></ol>
+
+<div class="pager"><a class="btn" href="#home">Previous</a><a class="btn" href="#project">Next</a></div>
+</section>
+<section class="page" id="project">
+<h2>My Drone Project</h2>
+<div class="script">
+<p>Drones are very easy to make but are very costly to build. I wanted to make one drone by myself using these components and assemble them to make the drone completely working. But I don’t have enough money, because making a drone by ourselves costs a minimum of ₹20,000 to ₹40,000.</p>
+<p>So if anyone viewing this website is interested in this kind of drone project and would like to help fund it, kindly help me. We (me and anyone who helps in funding) will create this project together, and if the project succeeds, credit will go to all the people who helped fund and create it. It is not necessary that only one person gives funds. 2, 3 or 4 people can together help in funding and creating this project.</p>
+<p>My name is Parth. I am a 14-year-old boy who is very interested in creating this project but does not have enough money for it.</p>
+<p><strong>I repeat that credit will go to all: fund providers and people who helped in creating this project.</strong></p>
+<p>If you are interested, kindly email me at <a class="mail" href="mailto:chudasamafalguni02@gmail.com?subject=Drone%20Project">chudasamafalguni02@gmail.com</a></p>
+<p>I repeat, email me at <a class="mail" href="mailto:chudasamafalguni02@gmail.com?subject=Drone%20Project">chudasamafalguni02@gmail.com</a></p>
+
+</div>
+<div class="poster"><svg viewBox="0 0 200 120" role="img" aria-label="Drone"><g stroke="currentColor" stroke-width="6" stroke-linecap="round" fill="none"><path d="M40 45L100 70L160 45"/><path d="M80 82l-12 22M120 82l12 22"/><path d="M40 45V32M160 45V32"/></g><g fill="currentColor"><rect x="72" y="56" width="56" height="30" rx="14"/><ellipse class="p" cx="40" cy="30" rx="34" ry="5"/><ellipse class="p" cx="160" cy="30" rx="34" ry="5"/></g><circle cx="100" cy="74" r="7" fill="#ffb627"/></svg>
+<h2>Help My Drone Take Off</h2>
+<p>Fund it, build it with me, share the credit.</p>
+<p style="margin-top:18px;font-weight:700">GO to gmail and mail at email address given</p>
+</div>
+<div class="pager"><a class="btn" href="#working">Previous</a><span class="btn off" aria-disabled="true">Next</span></div>
+</section>
+</main>
+<script>
+function show(){
+  var id=location.hash.slice(1);
+  if(!['home','working','project'].includes(id)) id='home';
+  document.querySelectorAll('.page').forEach(function(s){s.classList.toggle('show',s.id===id)});
+  document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.hash==='#'+id)});
+  window.scrollTo(0,0);
+}
+addEventListener('hashchange',show); show();
+</script>
+</body>
+</html>
